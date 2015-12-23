@@ -4,4 +4,4 @@ PureThermal 1 can be configured to use the USB Video Class (UVC) to send data to
 
 ## Acquiring Data from PC
 
-See [PureThermal 1 UCV capture examples repository](https://github.com/groupgets/purethermal1-uvc-capture) on GitHub.
+See [PureThermal 1 UVC capture examples repository](https://github.com/groupgets/purethermal1-uvc-capture) on GitHub.
