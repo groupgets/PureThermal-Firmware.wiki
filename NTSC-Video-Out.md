@@ -37,4 +37,8 @@ You'll have to change out the following resistors (0402 footprint, 1%) to form t
 
 ![PT1 resistor modifications for analog video](https://groupgets-files.s3.amazonaws.com/purethermal/github/resistors.png)
 
-Note that these values were available in small quantities on digikey. Should you be unable to find these exact values, do your best to approximate the following values: `{ 235, 470, 940, 1880 }`
+Note that these values were available in small quantities on digikey. Should you be unable to find these exact values, do your best to approximate the values: `{ 235, 470, 940, 1880 }`
+
+If you have an R2 board, the u.FL connector (`J1`) is also upside-down. Note the following picture where the ring/shield is connected to a raised pad. This raised pad should face down, and should not be soldered to the PT1 board.
+
+![Hirose u.FL connector](http://media.digikey.com/photos/Hirose%20Elect%20Photos/U.FL-R-SMT(01).jpg)
