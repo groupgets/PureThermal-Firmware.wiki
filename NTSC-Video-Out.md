@@ -2,7 +2,18 @@
 
 Boards from Get round 1 (green boards) and round 2 (blue boards, also store orders before Mar 2016) have the wrong resistor values to support video out. Additionally, round 2 boards have the uFL connector on upside-down. Round 3 (closing beginning of Mar 2016) will be ready for video.
 
-More info to follow regarding the necessary modifications to your board if you wish to support this feature.
+## Modifications for R1/R2 boards
+
+You'll have to change out the following resistors (0402 footprint, 1%) to form the correct values for the 4-bit DAC:
+
+    R5  (PB0)  -> 237Ω
+    R22 (PB1)  -> 470Ω
+    R23 (PB6)  -> 931Ω
+    R4  (PB10) -> 1.87kΩ
+
+![PT1 resistor modifications for analog video](https://groupgets-files.s3.amazonaws.com/purethermal/github/resistors.png)
+
+Note that these values were available in small quantities on digikey. Should you be unable to find these exact values, do your best to approximate the following values: `{ 235, 470, 940, 1880 }`
 
 ## Performance
 
