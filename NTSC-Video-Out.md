@@ -10,7 +10,19 @@ See branch [`analog-video-dma-gpio`](https://github.com/groupgets/purethermal1-f
 
 The PureThermal 1 board has a [Hirose u.FL connector](https://en.wikipedia.org/wiki/Hirose_U.FL) on the back that is hooked up through adder circuitry to timers on the STM32, and this can be used to generate NTSC video.
 
-To adapt this signal to an RCA video cable, we suggest a u.FL-SMA pigtail paired with SMA-BNC and then BNC-RCA adapters. It's complicated for now, but GroupGets is working on a custom cable assembly to clean this up.
+To adapt this signal to an RCA video cable, we suggest a u.FL-SMA pigtail paired with SMA-BNC and then BNC-RCA adapters.
+
+Terminating in RCA jack to connect a longer cable:
+
+* 1x [u.FL to SMA jack, pigtail (95 mm)](http://www.digikey.com/product-detail/en/taoglas-limited/CAB.011/931-1098-ND/2332725)
+* 1x [SMA plug to BNC jack](http://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/29-3855/J10098-ND/698065)
+* 1x [BNC plug to RCA jack](http://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/CP-AD-515/367-1013-ND/385338)
+
+Or terminating in RCA plug for a short connection:
+
+* 1x [u.FL to SMA plug, (200 mm)](http://www.digikey.com/product-detail/en/te-connectivity-amp-connectors/2032439-1/A36231-ND/1249195)
+* 1x [SMA jack to BNC plug](http://www.digikey.com/product-detail/en/winchester-electronics/3319505/991-1083-ND/2355621)
+* 1x [BNC jack to RCA plug](http://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/27-8110/367-1012-ND/385337)
 
 ## Performance
 
