@@ -22,7 +22,7 @@ To terminate in an RCA plug for a short connection:
 * 1x [SMA jack to BNC plug](http://www.digikey.com/product-detail/en/winchester-electronics/3319505/991-1083-ND/2355621)
 * 1x [BNC jack to RCA plug](http://www.digikey.com/product-detail/en/cinch-connectivity-solutions-aim-cambridge/27-8110/367-1012-ND/385337)
 
-Of course, if you have a lot of standard BNC cables with two jack ends sitting around like we do, you can adapt to the BNC jack, use your BNC cable, and terminate it with a BNC jack to RCA plug. Clearly, there's a few options here ;)
+Of course, if you have a lot of standard BNC cables with two plug ends sitting around like we do, you can adapt to the BNC jack, use your BNC cable, and terminate it with a BNC jack to RCA plug. Clearly, there's a few options here ;)
 
 ## Performance
 
