@@ -7,13 +7,15 @@ There are 5 extension units defined, unit IDs 3..7 map to lepton modules AGC, OE
 
 Some pseudo-code for taking a register like LEP_CID_SYS_SHUTTER_POSITION and computing the unit and control ids:
 
-	switch (LEP_CID_SYS_SHUTTER_POSITION & 0xff00)
+	lepton_cci_reg = LEP_CID_SYS_SHUTTER_POSITION
+
+	switch (lepton_cci_reg & 0xff00)
 	...
 		case LEP_CID_SYS_MODULE: // you must define this, note weird base for OEM module
 			unit_id = 6
 	...
 
-	control_id = ((LEP_CID_SYS_SHUTTER_POSITION & 0x00ff) >> 2) + 1
+	control_id = ((lepton_cci_reg & 0x00ff) >> 2) + 1
 
 * Each control responds to GET_LEN/MIN/MAX/INFO/DEF/CUR, and SET_CUR.
 * GET_MAX values for struct parameters return 0xff * LEN
