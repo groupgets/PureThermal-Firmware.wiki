@@ -20,7 +20,7 @@ Some pseudo-code for taking a register like LEP_CID_SYS_SHUTTER_POSITION and com
 * GET_DEF returns the same value as GET_CUR (the current value)
 * Lepton CCI Run commands are implemented as 1-byte controls. To run a command, instead of setting a parameter, issue a SET_CUR with a length of 1 and any 1-byte data (it will be ignored). This works for any register, including and not limited to the few that are actually overloaded. A GET_* request with a length of 1 has undefined behavior.
 
-2- and 4-byte controls can be mapped to V4L2 using uvcdynctrl on Linux. Here is a control mapping xml so that the controls can be accessed via guvcview (or other programs that support arbitrary user-defined V4L2 extensions):
+1-, 2-, and 4-byte controls can be mapped to V4L2 using uvcdynctrl on Linux. Here is a control mapping xml so that the controls can be accessed via guvcview (or other programs that support arbitrary user-defined V4L2 extensions):
 
 https://github.com/groupgets/purethermal1-uvc-capture/blob/master/v4l2/uvcdynctrl/pt1.xml
 https://github.com/groupgets/purethermal1-uvc-capture/blob/master/v4l2/uvcdynctrl/load.sh
