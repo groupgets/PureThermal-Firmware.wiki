@@ -25,7 +25,7 @@ Some pseudo-code for taking a register like LEP_CID_SYS_SHUTTER_POSITION and com
 https://github.com/groupgets/purethermal1-uvc-capture/blob/master/v4l2/uvcdynctrl/pt1.xml
 https://github.com/groupgets/purethermal1-uvc-capture/blob/master/v4l2/uvcdynctrl/load.sh
 
-uvcdynctrl's raw control functionality (through libwebcam) works to get/set the longer, more complex structures (as string mapping UVC controls to V4L2 extensions isn't implemented in the Kernel). The command-line interface for this is pretty awkward, but proves these will work on Linux. I have also done some basic testing on OS X through libuvc and qtkit with success there as well (including for long structures). Finally, I don't have a Windows machine, so I'll leave this as an exercise for the reader.
+uvcdynctrl's raw control functionality (through libwebcam) works to get/set the longer, more complex structures (as string mapping UVC controls to V4L2 extensions isn't implemented in the Kernel). The command-line interface for this is pretty awkward, but proves these will work on Linux. Some basic testing has been done on OS X through libuvc and qtkit with success there as well (including for long structures). Work on Windows here will be left as an exercise for the reader.
 
 Known bugs / WIP:
 
