@@ -3,7 +3,29 @@ The Lepton CCI interface is available though UVC extension units. This is a work
 You can find the work-in-progress code here (will be merged to development when complete):
 https://github.com/groupgets/purethermal1-firmware/tree/uvc-lepton-extension-units
 
-There are 5 extension units defined, unit IDs 3..7 map to lepton modules AGC, OEM, RAD, SYS, and VID, respectively. Within each of those extension units, control IDs 1..N are assigned to each register within the module, where N is the number of registers in the module, with a N=255 limit for each module (not encountered).
+There are 5 extension units defined, unit IDs 3..7 map to lepton modules AGC, OEM, RAD, SYS, and VID, respectively.
+
+	VC_CONTROL_XU_LEP_AGC
+	guid: 2d317470-656c-2d70-6167-632d30303030
+	unit id: 3
+
+	VC_CONTROL_XU_LEP_OEM
+	guid: 2d317470-656c-2d70-6f65-6d2d30303030
+	unit id: 4
+
+	VC_CONTROL_XU_LEP_RAD
+	guid: 2d317470-656c-2d70-7261-642d30303030
+	unit id: 5
+
+	VC_CONTROL_XU_LEP_SYS
+	guid: 2d317470-656c-2d70-7379-732d30303030
+	unit id: 6
+
+	VC_CONTROL_XU_LEP_VID
+	guid: 2d317470-656c-2d70-7669-642d30303030
+	unit id: 7
+
+Within each of those extension units, control IDs 1..N are assigned to each register within the module, where N is the number of registers in the module, with a N=255 limit for each module (not encountered).
 
 Some pseudo-code for taking a register like LEP_CID_SYS_SHUTTER_POSITION and computing the unit and control ids:
 
