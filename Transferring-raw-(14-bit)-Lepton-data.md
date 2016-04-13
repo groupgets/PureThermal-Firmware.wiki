@@ -3,7 +3,7 @@ This requires a custom firmware build based on the development branch of code:
 ```
 git clone https://github.com/groupgets/purethermal1-firmware
 cd purethermal1-firmware
-git checkoutout development
+git checkout development
 ```
 
 Then, change to the following settings in Inc/project_config.h:
