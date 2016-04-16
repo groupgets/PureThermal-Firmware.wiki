@@ -64,7 +64,7 @@ You can Right-click the project and select "Clean Project" to clean the source c
 
 1. Connect the ST-Link/V2 to your computer
 2. Plug the 20-pin JTAG ribbon cable into the connector on the debugging breakout board
-3. Connect the flat-flex cable (FFC) between the zero insertion force (ZIF) sockets on the PureThermal 1 board and the debugging breakout board. Note to do this, you pull up on the black latch on the ZIF, insert the FFC on the opposite side, and push the black latch back down to lock in the FFC.
+3. Connect the flat-flex cable (FFC) between the zero insertion force (ZIF) sockets on the PureThermal 1 board and the debugging breakout board. Note to do this, you pull up on the black latch on the ZIF, insert the FFC on the opposite side (exposed metal contacts should face down), and push the black latch back down to lock in the FFC.
 4. Make sure the PureThermal 1 board has power and is turned on. Even if you plug it into your USB port to power, you must press the ON/OFF switch so that the target has power applied
 5. Build the source code if you have not done so already
 6. Be sure to select the 'devboard' project in the project explorer, then open the menu Run -> Debug, choose 'Ac6 STM32 C/C++ Application' and press OK.
