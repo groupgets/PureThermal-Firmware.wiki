@@ -4,7 +4,7 @@ This wiki outlines how to set up this IDE, along with an [ST-LINK/V2 in-circuit 
 
 # Installation
 
-These installation instructions are an abridged version from the official [System Worbench for STM32 wiki](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse). Please go there if you run into any problems or need more support.
+These installation instructions are an abridged version from the official [System Workbench for STM32 wiki](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse). Please go there if you run into any problems or need more support.
 
 1. Install [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
 2. Install ST-Link/V2 driver
