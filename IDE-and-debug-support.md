@@ -4,9 +4,11 @@ This wiki outlines how to set up this IDE, along with an [ST-LINK/V2 in-circuit 
 
 These instructions are an abridged version from the official [System Worbench for STM32 wiki](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse). Please go there if you run into any problems or need more support.
 
+# Installation
+
 1. Install [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
 
-2. Install STLink driver
+2. Install ST-Link/V2 driver
 
     For Windows:
 
@@ -32,7 +34,7 @@ These instructions are an abridged version from the official [System Worbench fo
 
 3. Install AC6 System Workbench for STM32 in Eclipse
 
-    1. Start Eclipse then open menu "Help >> Install New Software"; this will open the "Available Software" dialog:
+    1. Start Eclipse then open menu "Help -> Install New Software"; this will open the "Available Software" dialog:
 
     2. You must then create a new update site, to be able to install System Workbench for STM32 - Bare Metal Edition:
 
@@ -42,4 +44,28 @@ These instructions are an abridged version from the official [System Worbench fo
 
     3. Then you should select all of the OpenSTM32 tools and click "Next>"
     4. You will then just have to accept the license and System Workbench for STM32 - Bare Metal edition will install itself in your Eclipse setup.
-    5. Note that you will probably have to restart Eclipse for the tools to be available; Eclipse will automatically suggest the restart.
+
+    Note that you will probably have to restart Eclipse for the tools to be available; Eclipse will automatically suggest the restart.
+
+# Importing Project
+
+1. From C/C++ perspective in Eclipse, open File -> Import...
+2. Select General > Existing Projects into Workspace, and press Next
+3. Select Browse, and navigate to the directory where you have cloned the purethermal1-firmware repository
+4. Select the project 'devboard' and press Finish
+
+You should now have the PureThermal 1 project in your Eclipse workspace (it is called 'devboard')
+
+# Building the Source code
+
+You can Right-click the project and select "Clean Project" to clean the source code directory and "Build Project" to build the source.
+
+# Downloading code and debugging
+
+1. Connect the ST-Link/V2 to your computer
+2. Plug the 20-pin JTAG ribbon cable into the connector on the debugging breakout board
+3. Connect the flat-flex cable (FFC) between the zero insertion force (ZIF) sockets on the PureThermal 1 board and the debugging breakout board. Note to do this, you pull up on the black latch on the ZIF, insert the FFC on the opposite side, and push the black latch back down to lock in the FFC.
+4. Make sure the PureThermal 1 board has power and is turned on. Even if you plug it into your USB port to power, you must press the ON/OFF switch so that the target has power applied
+5. Build the source code if you have not done so already
+6. Be sure to select the 'devboard' project in the project explorer, then open the menu Run -> Debug, choose 'Ac6 STM32 C/C++ Application' and press OK.
+7. Code will be downloaded and execution will begin and then automatically halt before running `MX_GPIO_Init();`. You can now set additional breakpoints and press Resume (or F8) to continue execution.
