@@ -54,4 +54,3 @@ uvcdynctrl's raw control functionality (through libwebcam) works to get/set the 
 Known bugs / WIP:
 
 * GET_MIN always returns 0x00 * LEN, which is OK for 99% of controls, except for a couple enumerations that accept negative values. This shouldn't affect your ability to actually set these values as long as your OS does not restrict you from doing so.
-* Occasionally, issuing an XU request puts a running UVC stream into a non-working state. Work arounds: stopping and restarting the UVC stream recovers from this state (reset of Lepton or PT1 is not required), or do not have UVC streaming enabled while issuing the CCI command(s).
