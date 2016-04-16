@@ -47,7 +47,7 @@ These instructions are an abridged version from the official [System Worbench fo
 
     Note that you will probably have to restart Eclipse for the tools to be available; Eclipse will automatically suggest the restart.
 
-# Clone git repository
+# Clone PT1 git repo
 
 Clone and check out the development branch of code if you have not done so already. Note you must be on the development branch for now! This will be made an official release soon, but is pending further testing.
 
