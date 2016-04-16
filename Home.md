@@ -7,3 +7,7 @@ Under-development features for the reference firmware will be maintained in the 
 ## Contributing
 
 If you have developed a new feature you'd like to see included in the reference firmware, pull requests are very welcome. Please make pull requests against the `development` branch.
+
+## Development
+
+[IDE and debugging setup](https://github.com/groupgets/purethermal1-firmware/wiki/IDE-and-debug-support)
