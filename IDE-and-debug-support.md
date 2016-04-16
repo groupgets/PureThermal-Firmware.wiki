@@ -7,7 +7,6 @@ These instructions are an abridged version from the official [System Worbench fo
 # Installation
 
 1. Install [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
-
 2. Install ST-Link/V2 driver
 
     For Windows:
@@ -24,9 +23,11 @@ These instructions are an abridged version from the official [System Worbench fo
     For Linux:
 
     1. Download the tarball containing udev rules: http://www.openstm32.org/dl160
-    2. Extract the tarball into /etc/udev/rules.d under root permission
+    2. Extract the tarball into /etc/udev/rules.d under root permission:
 
-       `sudo tar -xf stlink_udev_rule.tar.bz2 -C /etc/udev/rules.d`
+       ```
+sudo tar -xf stlink_udev_rule.tar.bz2 -C /etc/udev/rules.d
+       ```
 
     For Mac:
 
@@ -35,7 +36,6 @@ These instructions are an abridged version from the official [System Worbench fo
 3. Install AC6 System Workbench for STM32 in Eclipse
 
     1. Start Eclipse then open menu "Help -> Install New Software"; this will open the "Available Software" dialog:
-
     2. You must then create a new update site, to be able to install System Workbench for STM32 - Bare Metal Edition:
 
         1. You should click on "Add:" 
