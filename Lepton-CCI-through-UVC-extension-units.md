@@ -1,7 +1,7 @@
-The Lepton CCI interface is available though UVC extension units. This is a work-in-progress, but is complete enough to begin integration work. There are a couple items still to be addressed, see end of this article for known issues.
+The Lepton CCI interface is available though UVC extension units.
 
-You can find the work-in-progress code here (will be merged to development when complete):
-https://github.com/groupgets/purethermal1-firmware/tree/uvc-lepton-extension-units
+You can find the feature-complete development code on the development branch:
+https://github.com/groupgets/purethermal1-firmware/tree/development
 
 There are 5 extension units defined, unit IDs 3..7 map to lepton modules AGC, OEM, RAD, SYS, and VID, respectively.
 
