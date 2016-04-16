@@ -2,9 +2,9 @@ The PureThermal 1 firmware package includes project support for [AC6 System Work
 
 This wiki outlines how to set up this IDE, along with an [ST-LINK/V2 in-circuit debugger/programmer](http://www2.st.com/content/st_com/en/products/development-tools/hardware-development-tools/development-tool-hardware-for-mcus/debug-hardware-for-mcus/debug-hardware-for-stm32-mcus/st-link-v2.html). On Linux and Mac, this setup will also work with other OpenOCD-compatible programmers by a simple change to the `PureThermal.cfg` configuration file that is part of the firmware package.
 
-These instructions are an abridged version from the official [System Worbench for STM32 wiki](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse). Please go there if you run into any problems or need more support.
-
 # Installation
+
+These installation instructions are an abridged version from the official [System Worbench for STM32 wiki](http://www.openstm32.org/Installing+System+Workbench+for+STM32+from+Eclipse). Please go there if you run into any problems or need more support.
 
 1. Install [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/mars2)
 2. Install ST-Link/V2 driver
