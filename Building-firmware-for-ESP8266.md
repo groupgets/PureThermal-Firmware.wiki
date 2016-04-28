@@ -24,8 +24,6 @@ GPIO 0       GND
 GND          GND
 ```
 
-*Disconnect GPIO 0 to get out of bootloader mode.
-
 ###Software Installation
 
 ####Linux
