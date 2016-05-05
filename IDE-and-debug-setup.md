@@ -49,12 +49,10 @@ sudo tar -xf stlink_udev_rule.tar.bz2 -C /etc/udev/rules.d
 
 # Clone PT1 git repo
 
-Clone and check out the development branch of code if you have not done so already. Note you must be on the development branch for now! This will be made an official release soon, but is pending further testing.
+Clone and check out the PureThermal 1 firmware code if you have not done so already.
 
 ```
 git clone https://github.com/groupgets/purethermal1-firmware
-cd purethermal1-firmware
-git checkout development
 ```
 
 # Importing Project
