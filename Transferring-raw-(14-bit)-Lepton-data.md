@@ -1,19 +1,8 @@
-This requires a custom firmware build:
+The Y16 UVC data type will contain raw 14-bit lepton data. Firmware versions 1.0.0 and greater support Y16 and RGB imaging without code changes.
 
-```
-git clone https://github.com/groupgets/purethermal1-firmware
-cd purethermal1-firmware
-```
+You will also need to explicitly set the frame format for capture on the host. Many programs default to using a YUV format (or Y8/GRAY), and those will be auto-scaled. Only the Y16 format will contain raw lepton data.
 
-Then, change to the following settings in Inc/project_config.h:
+An example for capturing raw 14-bit data is available in the UVC capture examples repository:
+https://github.com/groupgets/purethermal1-uvc-capture/blob/master/python/uvc-radiometry.py
 
-```
-// #define ENABLE_LEPTON_AGC
-#define Y16
-```
-
-Finally, build the firmware and flash it onto the PT1 board following the instructions in the project readme.
-
-This will allow you to download data using the Y16 UVC data type, which will contain raw 14-bit lepton data.
-
-Finally, you will also need to explicitly set the frame format for capture on the host. Many programs default to using a YUV format (or Y8/GRAY), and those will be auto-scaled. Only the Y16 format will contain raw lepton data.
+The GetThermal program will also acquire raw 14-bit data from Radiometric Leptons by default.
